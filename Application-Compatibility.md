@@ -22,7 +22,7 @@
 
 | Application Name | Version | Test Date | OCA Version | Notes | Screenshot |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Discord** | 0.309.0 | 2024 | Latest | Regression in 4.0.1 version | <a href="https://github.com/Skulltrail192/One-Core-API-Binaries/assets/5159776/eb673541-4e66-4c76-867e-346edbaaa0af" target="_blank"><img src="https://github.com/Skulltrail192/One-Core-API-Binaries/assets/5159776/eb673541-4e66-4c76-867e-346edbaaa0af" width="150"></a> |
+| **Discord** | 0.309.0 | 2024 | 3.0.5 | Regression in 4.0.1 version | <a href="https://github.com/Skulltrail192/One-Core-API-Binaries/assets/5159776/eb673541-4e66-4c76-867e-346edbaaa0af" target="_blank"><img src="https://github.com/Skulltrail192/One-Core-API-Binaries/assets/5159776/eb673541-4e66-4c76-867e-346edbaaa0af" width="150"></a> |
 | **Telegram Desktop** | Latest | 2024 | Latest | Telegram 6.x doesn't work | <a href="https://github.com/Skulltrail192/One-Core-API-Binaries/assets/5159776/d23b9add-629d-45a3-a8e1-c331271bc0d3" target="_blank"><img src="https://github.com/Skulltrail192/One-Core-API-Binaries/assets/5159776/d23b9add-629d-45a3-a8e1-c331271bc0d3" width="150"></a> |
 | **Zoom** | Latest | 2023 | Latest | | <a href="https://github.com/Skulltrail192/One-Core-API-Binaries/assets/5159776/d002cf1b-c5f4-4c0c-b629-00e031a56765" target="_blank"><img src="https://github.com/Skulltrail192/One-Core-API-Binaries/assets/5159776/d002cf1b-c5f4-4c0c-b629-00e031a56765" width="150"></a> |
 
