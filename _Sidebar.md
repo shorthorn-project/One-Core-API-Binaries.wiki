@@ -3,6 +3,7 @@
 * [[Installation Guide]]
 * [[Application Compatibility]]
 * [[Known Limitations]]
+* [[Bug Reporting]]
 * [[Showcase]]
 
 ### Project Links
