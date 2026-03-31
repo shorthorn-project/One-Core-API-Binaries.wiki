@@ -1,5 +1,3 @@
-# Bug Reporting
-
 To ensure the continuous improvement of One-Core-API and facilitate efficient debugging, all technical reports must adhere to the following documentation standards. 
 
 ---
