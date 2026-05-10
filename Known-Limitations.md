@@ -19,7 +19,7 @@
 *   **Tor Browser** has stopped working in recent versions.
 *   **Chrome 111+** and **Opera** (all versions after 36) sandbox features are currently non-functional.
 *   **Discord 0.30X** is currently crashing due to a regression.
-*   **Skype Classic** may initialize without its main window.
+*   **Skype Classic** has no main window on Windows XP SP3 and hang with 50% of CPU
 *   **Telegram 6.x** and **WeChat 3.2.1** (on XP x64) are currently not working.
 
 ## Development and Tools
