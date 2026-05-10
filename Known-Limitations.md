@@ -18,16 +18,15 @@
 *   Modern Electron-based installers (e.g., Microsoft Teams, GIMP 3.0 RC2) may crash during the installation phase. Use portable versions where possible.
 *   **Tor Browser** has stopped working in recent versions.
 *   **Chrome 111+** and **Opera** (all versions after 36) sandbox features are currently non-functional.
-*   **Discord 0.309** is currently crashing due to a regression.
+*   **Discord 0.30X** is currently crashing due to a regression.
 *   **Skype Classic** may initialize without its main window.
 *   **Telegram 6.x** and **WeChat 3.2.1** (on XP x64) are currently not working.
 
 ## Development and Tools
 *   Some versions of **Git** may hang on **Server 2003** and **XP 32-bit**, though latest builds seem to work fine.
 *   **Visual Studio Code** may not work when launched in compatibility mode.
-*   **Visual Studio 2010** splash screen renders without text.
 *   **Visual Studio 2003** installer may fail to call its internal processes.
-*   **DoubleCommander** does not start because `comctl32` requires `comctlext`.
+*   **DoubleCommander** does not start because `comctl32` requires `comctlext`. (seem fixed)
 
 ## Windows Live Essentials
 *   **Windows Live Messenger** (2011/2012) causes 50% CPU usage during startup.
@@ -43,11 +42,8 @@
     *   It may crash multiple times on **XP SP3** or show "unexpected error" on **Server 2003 RTM**, **XP RTM/SP1** and **LH 5001**. If this occurs, change compatibility from Windows 10 to Windows 7 and start Steam again.
     *   Old **Valve** games launched via Steam may crash on **XP** due to **libcef** issues.
 *   **Windows Media Player 10** will fail to install on **XP x86** after OCA is deployed because it verifies the kernel version. You must install WMP10 before installing OCA.
-*   **Java 1.8.191** and newer will not install on **XP SP3** and **Server 2003 x86**.
 *   **Adobe Reader DC** is experiencing an installation regression on **XP x64**.
 *   **Android emulators** (new versions) and **GameLoop** installer fail to install on all systems.
-*   **CCleaner** causes 50% CPU usage on **Server 2003**.
-*   **iTunes** music conversion on **XP SP3** is broken in **OCA 4.0.3** and newer.
 *   **RG Mechanics** repacks no longer work on **Server 2003** and **XP x64**.
 *   Some repack installers may have issues with title bars and special dialog themes.
 
