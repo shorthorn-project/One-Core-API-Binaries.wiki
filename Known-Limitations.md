@@ -10,15 +10,19 @@
 *   **WindowBlinds** may fail to change visual styles correctly.
 
 ## Browsers and Communication
-*   YouTube playback and general rendering are currently broken in **Firefox 131** and newer. It is strongly recommended to use **Firefox 115 ESR** or **128 ESR**.
+*   YouTube playback (also mp3 audio streams) and general rendering are currently broken in **Firefox 131** and newer (ditto for Waterfox G6.6 or higher, Librewolf, Floorp, Zen Browser...). It is strongly recommended to use **Firefox 115 ESR** (supported until August 2026) or **128 ESR**. The only Gecko-engined browser that supports YouTube playback in latest versions are:
+    *   r3dfox: for h.264/AAC support, Windows Vista (Service Pack 2) compatibility is required. Otherwise only VP9/AV1 will play
+    *   Firefox for Windows 7 (only 32 bit): same requirement as r3dfox. 64 bit version does not support YouTube or mp3 audio streams.
+    *   Despite that, multimedia support isn't fully incompatible, allowing to play videos on websites like X/Twitter, Reddit or Bilibili
 *   **Opera (v39 – v50)** may require specific command-line parameters to function:
     *   `--disable-gpu` (to prevent black screen rendering).
     *   `--single-process` (to prevent infinite page loading).
-*   Recent versions of **Pale Moon** may encounter "Side-by-Side configuration" (SxS) errors.
+*   Recent versions of **Pale Moon** may encounter "Side-by-Side configuration" (SxS) errors. Also newer x64 versions than 33.3.0 won't work due to AVX requirement. Please use custom SSE2 build
+*   SeaMonkey, Pale Moon, New Moon and Basilisk on certain setups might render only black screen instead of GUI. 
 *   Modern Electron-based installers (e.g., Microsoft Teams, GIMP 3.0 RC2) may crash during the installation phase. Use portable versions where possible.
 *   **Tor Browser** has stopped working in recent versions.
 *   **Chrome 111+** and **Opera** (all versions after 36) sandbox features are currently non-functional.
-*   **Discord 0.30X** is currently crashing due to a regression.
+*   **Discord 0.30X** is currently crashing due to a regression (Electron version of Discord is too old)
 *   **Skype Classic** has no main window on Windows XP SP3 and hang with 50% of CPU
 *   **Telegram 6.x** and **WeChat 3.2.1** (on XP x64) are currently not working.
 
