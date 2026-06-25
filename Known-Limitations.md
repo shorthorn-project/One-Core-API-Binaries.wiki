@@ -23,9 +23,7 @@
 *   **Telegram 6.x** and **WeChat 3.2.1** (on XP x64) are currently not working.
 
 ## Development and Tools
-*   Some versions of **Git** may hang on **Server 2003** and **XP 32-bit**, though latest builds seem to work fine.
 *   **Visual Studio Code** may not work when launched in compatibility mode.
-*   **Visual Studio 2003** installer may fail to call its internal processes.
 *   **DoubleCommander** does not start because `comctl32` requires `comctlext`. (seem fixed)
 
 ## Windows Live Essentials
@@ -36,11 +34,10 @@
 ## Other
 *   Standard Microsoft installers for ~~.NET 4.6,~~ 4.7, and 4.8 are **not supported**. 
     *   **Solution**: You must use community-repacked versions. Recommended sources include [abbodi1406's repacks](https://github.com/abbodi1406/dotNetFx4xW7) or specialized builds found on technical forums like [WinCert](https://www.wincert.net/forum/topic/13805-microsoft-net-framework-472-full-x86x64-incl-language-packs-by-ricktendo/).
-*   One-Core-API packages **cannot** be integrated into a Windows ISO via nLite. This is due to the use of the "SFXCAB Substitute" toolset, which is incompatible with standard Microsoft hotfix integration methods.
+*   One-Core-API **cannot** be integrated into a Windows ISO via nLite. This is due to the use of the "SFXCAB Substitute" toolset, which is incompatible with standard Microsoft hotfix integration methods.
 *   The standard installer for **Office 2013** is currently incompatible and will likely crash during deployment.
-*   **Steam** requires manual application of "Windows 7" compatibility mode to prevent the **steamwebhelper** from crashing.
-    *   It may crash multiple times on **XP SP3** or show "unexpected error" on **Server 2003 RTM**, **XP RTM/SP1** and **LH 5001**. If this occurs, change compatibility from Windows 10 to Windows 7 and start Steam again.
-    *   Old **Valve** games launched via Steam may crash on **XP** due to **libcef** issues.
+*   ~~**Steam** requires manual application of "Windows 7" compatibility mode to prevent the **steamwebhelper** from crashing.~~ Fixed in 4.0.8, need more proofs.
+    *   Old **Valve** games launched via Steam may crash on **XP** due to **libcef** issues. **UPDATE 25/06** This issue will be fixed in the next canary version.
 *   **Windows Media Player 10** will fail to install on **XP x86** after OCA is deployed because it verifies the kernel version. You must install WMP10 before installing OCA.
 *   **Adobe Reader DC** is experiencing an installation regression on **XP x64**.
 *   **Android emulators** (new versions) and **GameLoop** installer fail to install on all systems.
